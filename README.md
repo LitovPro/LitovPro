@@ -161,20 +161,6 @@
 
 [![View Project](https://img.shields.io/badge/View_Project-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LitovPro/gropy)
 
-## 🏆 Достижения и сертификаты
-
-### 📜 Сертификаты
-- 🎓 **Full Stack Development** - Комплексная разработка веб-приложений
-- 🤖 **AI/ML Integration** - Интеграция искусственного интеллекта в приложения
-- 📱 **Mobile Development** - Кроссплатформенная мобильная разработка
-- ☁️ **Cloud Architecture** - Проектирование облачных решений
-
-### 🏅 Достижения
-- 🥇 **Production-ready проекты** - Успешный запуск коммерческих решений
-- 🚀 **Performance Optimization** - Увеличение производительности на 40%
-- 🌍 **International Projects** - Работа с многоязычными интерфейсами
-- 💡 **Innovation Awards** - Признание за инновационные решения
-
 ## 📊 Статистика GitHub
 
 <div align="center">
@@ -194,7 +180,7 @@
 ## 🎯 Цели на 2025
 
 ### 🚀 Профессиональное развитие
-- [ ] 🧠 **Изучить новые AI технологии** - GPT-4, LangChain, Vector DB
+- [ ] 🧠 **Изучить новые AI технологии** - GPT-5, LangChain, Vector DB
 - [ ] ☁️ **Углубить знания в Cloud** - AWS, Google Cloud, Azure
 - [ ] 🔒 **Изучить Cybersecurity** - Безопасность приложений
 - [ ] 📊 **Data Science** - Анализ данных и машинное обучение
